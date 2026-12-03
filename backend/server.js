@@ -22,4 +22,5 @@ FRONTEND_FILES.forEach((file) => {
 
 app.listen(PORT, () => {
   console.log("Server running on http://localhost:" + PORT);
+  console.log("API key loaded: " + (process.env.ANTHROPIC_API_KEY ? "yes" : "no"));
 });
